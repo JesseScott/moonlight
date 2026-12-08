@@ -98,8 +98,8 @@ def make_screenshots(font_path=None):
         out_dir = os.path.join(SHOTS, "phone-captioned", lang)
         os.makedirs(out_dir, exist_ok=True)
         for name, caption in captions.items():
-            shot = Image.open(os.path.join(SHOTS, "phone", f"{name}.png"))
-            out = os.path.join(out_dir, f"{name}.png")
+            shot = Image.open(os.path.join(SHOTS, "phone", f"phone-{name}.png"))
+            out = os.path.join(out_dir, f"phone-{lang}-{name}.png")
             captioned(shot, caption, font_path).save(out, optimize=True)
             print(out)
 
