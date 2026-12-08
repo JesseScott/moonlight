@@ -4,14 +4,18 @@ The images for the Play Console store listing (the text is in `../play-store`). 
 
 | Folder or file | Play Console field | Size |
 |---|---|---|
-| `phone/` | Phone screenshots | 1080 x 2160 |
-| `phone-captioned/en`, `phone-captioned/es` | Phone screenshots with a caption, per listing language | 1080 x 2160 |
-| `tablet-7in/` | 7-inch tablet screenshots | 1200 x 1920 |
-| `tablet-10in/` | 10-inch tablet screenshots | 2560 x 1600 |
-| `wear/` | Wear OS screenshots | 454 x 454 |
+| `phone/phone-*.png` | Phone screenshots, without captions | 1080 x 2160 |
+| `phone-captioned/en/phone-en-*.png`, `phone-captioned/es/phone-es-*.png` | Phone screenshots with a caption, per listing language (the ones to upload) | 1080 x 2160 |
+| `tablet-7in/tablet7-*.png` | 7-inch tablet screenshots | 1200 x 1920 |
+| `tablet-10in/tablet10-*.png` | 10-inch tablet screenshots | 2560 x 1600 |
+| `wear/wear-*.png` | Wear OS screenshots | 454 x 454 |
 | `icon-512.png` | App icon | 512 x 512 |
 | `feature-graphic-1024x500.png` | Feature graphic | 1024 x 500 |
 | `video/moonlight-lunar-month.mp4` | Promo video (upload to YouTube, paste the link) | 1080 x 1920, 20 s |
+
+Every file name starts with its form factor (and, for captioned shots, its language), because Play Console's asset
+library shows only the file name. Upload screenshots in their number order. Screenshots are 24-bit PNGs with no alpha
+channel, as Play asks; keep new ones that way (`Image.convert("RGB")` in Pillow).
 
 ## How they were made
 
